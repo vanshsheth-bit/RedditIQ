@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+
+# VCS
+.git/
+.gitignore
+
+# Django / build
+staticfiles/
+media/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node/Next (not used in backend context)
+node_modules/
+.next/
+
+# IDE
+.vscode/
+.idea/
+
+# SQLite (not used in prod, but ignore if present)
+db.sqlite3
