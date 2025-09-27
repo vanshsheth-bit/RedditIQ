@@ -1,0 +1,64 @@
+# --- Global ---
+.DS_Store
+Thumbs.db
+*.log
+*.pid
+.env
+.env.*
+.env.local
+*.pyc
+__pycache__/
+.cache/
+coverage/
+
+# --- Git ---
+.git-credentials
+.gitconfig.local
+
+# --- Python/Django ---
+.venv/
+venv/
+.envrc
+migrations/**/__pycache__/
+*.sqlite3
+/media/
+/staticfiles/
+staticfiles/
+collectstatic/
+
+# Byte-compiled / optimized / DLL files
+*.py[cod]
+*$py.class
+
+# Django stuff:
+local_settings.py
+
+# --- Node/Next.js ---
+frontend/node_modules/
+frontend/.next/
+frontend/.vercel/
+frontend/.turbo/
+frontend/.swc/
+frontend/out/
+frontend/.eslintcache
+
+# Build artifacts
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Docker
+*.env.docker
+.docker/
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Logs
+backend/*.log
+frontend/*.log
